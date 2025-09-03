@@ -39,3 +39,8 @@ yarn-error.log*
 
 # vercel
 .vercel
+.trunk/actions
+.trunk/logs
+.trunk/notifications
+.trunk/out
+.trunk/tools
